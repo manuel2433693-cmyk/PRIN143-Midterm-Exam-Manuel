@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Games
+    xmlns="https://www.example.com/PRIN143-Midterm-Manuel"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://www.example.com/PRIN143-Midterm-Manuel PRIN143-Midterm-Manuel.xsd">
+  <Game>
+    <Id>G001</Id>
+    <Title>Minecraft</Title>
+    <ReleaseDate>2011-11-18</ReleaseDate>
+
+    <Rating>
+      <Status>Positive</Status>
+      <ReviewSummary>Sandbox game known for creativity and endless exploration.</ReviewSummary>
+    </Rating>
+
+    <Price>
+      <ActualPrice>1500.00</ActualPrice>
+      <CurrentPrice Currency="PHP">1200.00</CurrentPrice>
+    </Price>
+
+    <Platform>Windows</Platform>
+    <Platform>macOS</Platform>
+    <Platform>SteamOS + Linux</Platform>
+
+    <Categories>
+      <Category>Sandbox</Category>
+      <Category>Adventure</Category>
+    </Categories>
+  </Game>
+</Games>
